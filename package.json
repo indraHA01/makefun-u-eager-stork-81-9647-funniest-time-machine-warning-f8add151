@@ -1,0 +1,1 @@
+{"description":"Funniest Time Machine Warning Label — make.fun bounty entry","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"makefun-funniest-time-machine-warning-label","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
